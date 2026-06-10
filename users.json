@@ -1,0 +1,14 @@
+{
+  "alice": {
+    "password": "exec123",
+    "role": "EXECUTIVE"
+  },
+  "bob": {
+    "password": "emp456",
+    "role": "EMPLOYEE"
+  },
+  "carol": {
+    "password": "user789",
+    "role": "USER"
+  }
+}
